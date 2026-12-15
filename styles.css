@@ -155,6 +155,21 @@ p { margin: 0; }
 .hero-art .trail { stroke: var(--accent); opacity: .35; stroke-width: 7; }
 .hero-art .node { fill: var(--surface); stroke: var(--accent); stroke-width: 2.4; }
 .hero-art .node.solid { fill: var(--accent); stroke: none; }
+.hero-art .plane { display: none; }
+/* Intro: a plane flies the route from the first node to the last while the
+   line draws itself. Reduced-motion users get the finished static route. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-art .route { stroke-dasharray: 100; stroke-dashoffset: 100; animation: route-draw 3.6s cubic-bezier(.45, .05, .35, 1) .5s forwards; }
+  .hero-art .plane {
+    display: block; fill: var(--accent); stroke: var(--surface); stroke-width: 1.2; stroke-linejoin: round;
+    offset-path: path("M44 236C92 212 104 176 148 170c48-7 58-54 120-84");
+    offset-rotate: auto; offset-distance: 0%;
+    filter: drop-shadow(0 2px 3px rgba(61, 82, 102, .3));
+    animation: plane-fly 3.6s cubic-bezier(.45, .05, .35, 1) .5s forwards;
+  }
+}
+@keyframes route-draw { to { stroke-dashoffset: 0; } }
+@keyframes plane-fly { to { offset-distance: 100%; } }
 .hero h1 { font-size: clamp(2.6rem, 6.4vw, 4.6rem); font-weight: 600; letter-spacing: -0.035em; }
 .role { margin-top: 20px; font-size: clamp(1.1rem, 2vw, 1.3rem); color: var(--ink-strong); font-weight: 500; max-width: 30ch; line-height: 1.4; }
 .focus { margin-top: 14px; color: var(--accent); font-size: 15.5px; font-weight: 500; }
