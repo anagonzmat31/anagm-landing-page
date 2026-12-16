@@ -132,7 +132,8 @@ nav .links a:hover { color: var(--ink-strong); }
 main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 section { padding: 112px 0; }
 
-h1, h2, h3 { color: var(--ink-strong); margin: 0; letter-spacing: -0.02em; line-height: 1.15; }
+button { font-family: inherit; }
+h1, h2, h3 { color: var(--ink-strong); margin: 0; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
 p { margin: 0; }
 
 /* Hero */

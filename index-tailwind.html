@@ -376,7 +376,8 @@
   <!-- Tailwind components for what repeats a lot -->
   <style type="text/tailwindcss">
     @layer base {
-    h1, h2, h3 { @apply text-ink-strong tracking-[-0.02em] leading-[1.15]; }
+    button { font-family: inherit; }
+    h1, h2, h3 { @apply text-ink-strong font-semibold tracking-[-0.02em] leading-[1.15]; }
   }
   @layer components {
     .btn { @apply inline-flex flex-[1_1_100%] items-center justify-center gap-2.5 rounded-full border border-transparent px-[26px] py-3.5 text-[15px] font-semibold no-underline transition duration-200 hover:-translate-y-px hover:shadow-card md:flex-none; }
