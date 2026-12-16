@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ana González · Industrial Engineer</title>
+  <meta name="description"
+    content="Industrial Engineer and Global Transport Capabilities Manager at Pfizer. Pharma supply chain, cold chain, digital transformation and AI.">
+  <!-- Inter self-hosted (copied out of styles.css, which is left untouched) -->
+  <link rel="stylesheet" href="fonts.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        // Same breakpoints as the original CSS (720px / 1020px), mobile-first.
+        screens: { md: "721px", lg: "1021px" },
+        extend: {
+          // Colours point at CSS variables so light/dark keep working like in styles.css.
+          colors: {
+            bg: "var(--bg)", surface: "var(--surface)", neutral: "var(--neutral)",
+            mint: "var(--mint)", aqua: "var(--aqua)", sky: "var(--sky)",
+            ink: "var(--ink)", "ink-strong": "var(--ink-strong)", "ink-soft": "var(--ink-soft)",
+            accent: "var(--accent)", line: "var(--line)",
+            "btn-bg": "var(--btn-bg)", "btn-ink": "var(--btn-ink)", "chip-ink": "var(--chip-ink)",
+            header: "var(--header-bg)"
+          },
+          boxShadow: { card: "var(--shadow)", hover: "var(--shadow-hover)", chip: "var(--shadow-sm)" },
+          fontFamily: { sans: ['"Inter"', '"Aptos"', "system-ui", "-apple-system", '"Segoe UI"', "Roboto", "sans-serif"] }
+        }
+      }
+    };
+  </script>
+
+  <!-- Theme tokens (identical to styles.css) + the few things utilities cannot express -->
+  <style>
+    :root {
+      color-scheme: light;
+      --header-h: 96px;
+      --bg: #F8FAF9;
+      --surface: #FFFFFF;
+      --neutral: #ECEFEA;
+      --mint: #CFE8DF;
+      --aqua: #9CCFCB;
+      --sky: #A9C7E8;
+      --ink: #3D5266;
+      --ink-strong: #2A3C4D;
+      --ink-soft: #5D7184;
+      --accent: #266B6F;
+      --line: rgba(61, 82, 102, 0.12);
+      --shadow: 0 1px 2px rgba(61, 82, 102, 0.05), 0 10px 28px rgba(61, 82, 102, 0.06);
+      --shadow-hover: 0 2px 4px rgba(61, 82, 102, 0.06), 0 16px 36px rgba(61, 82, 102, 0.10);
+      --shadow-sm: 0 1px 3px rgba(61, 82, 102, 0.15);
+      --btn-bg: #9CCFCB;
+      --btn-ink: #1F3345;
+      --chip-ink: #FFFFFF;
+      --header-bg: rgba(248, 250, 249, 0.82);
+      --glow-a: rgba(207, 232, 223, 0.9);
+      --glow-b: rgba(169, 199, 232, 0.55);
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    @media (min-width: 721px) {
+      :root {
+        --header-h: 64px;
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #121A1E;
+        --surface: #1A2429;
+        --neutral: #202C32;
+        --mint: #2B4A47;
+        --aqua: #5E9C98;
+        --sky: #6F93B8;
+        --ink: #D5E0E4;
+        --ink-strong: #EEF4F6;
+        --ink-soft: #A5B6BC;
+        --accent: #8CCFC9;
+        --line: rgba(230, 238, 240, 0.12);
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px rgba(0, 0, 0, 0.2);
+        --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 16px 36px rgba(0, 0, 0, 0.3);
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+        --btn-bg: #5E9C98;
+        --btn-ink: #0C1518;
+        --chip-ink: #0C1518;
+        --header-bg: rgba(18, 26, 30, 0.82);
+        --glow-a: rgba(43, 74, 71, 0.7);
+        --glow-b: rgba(111, 147, 184, 0.28);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #121A1E;
+      --surface: #1A2429;
+      --neutral: #202C32;
+      --mint: #2B4A47;
+      --aqua: #5E9C98;
+      --sky: #6F93B8;
+      --ink: #D5E0E4;
+      --ink-strong: #EEF4F6;
+      --ink-soft: #A5B6BC;
+      --accent: #8CCFC9;
+      --line: rgba(230, 238, 240, 0.12);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px rgba(0, 0, 0, 0.2);
+      --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 16px 36px rgba(0, 0, 0, 0.3);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+      --btn-bg: #5E9C98;
+      --btn-ink: #0C1518;
+      --chip-ink: #0C1518;
+      --header-bg: rgba(18, 26, 30, 0.82);
+      --glow-a: rgba(43, 74, 71, 0.7);
+      --glow-b: rgba(111, 147, 184, 0.28);
+    }
+
+    /* One source of truth for both languages: only the active one is shown. */
+    html[lang="en"] span[lang="es"],
+    html[lang="es"] span[lang="en"] {
+      display: none;
+    }
+
+    html {
+      scroll-padding-top: calc(env(safe-area-inset-top, 0px) + var(--header-h) + 8px);
+      scroll-behavior: smooth;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      height: env(safe-area-inset-top, 0px);
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      z-index: 10;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    /* Full-bleed section tint without 100vw */
+    .band {
+      position: relative;
+      background: var(--neutral);
+      box-shadow: 0 0 0 100vmax var(--neutral);
+      clip-path: inset(0 -100vmax);
+    }
+
+    /* SVG icon strokes */
+    .icon svg,
+    .proj-icon svg,
+    .hint svg,
+    .to-top svg {
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 1.7;
+    }
+
+    .proj-icon svg {
+      width: 22px;
+      height: 22px;
+      stroke-width: 1.7;
+    }
+
+    .hint svg {
+      width: 16px;
+      height: 16px;
+      stroke-width: 1.8;
+    }
+
+    .to-top svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2;
+    }
+
+    /* Hero art */
+    .hero-art .halo {
+      fill: var(--mint);
+      opacity: .34;
+    }
+
+    .hero-art .ring {
+      fill: none;
+      stroke: var(--aqua);
+      stroke-width: 1.4;
+      opacity: .75;
+    }
+
+    .hero-art .grid-line {
+      fill: none;
+      stroke: var(--sky);
+      stroke-width: 1.2;
+      opacity: .6;
+      stroke-linecap: round;
+    }
+
+    .hero-art .faint {
+      opacity: .4;
+    }
+
+    .hero-art .dot {
+      fill: var(--sky);
+      opacity: .7;
+    }
+
+    .hero-art .route {
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 2.6;
+      stroke-linecap: round;
+    }
+
+    .hero-art .trail {
+      stroke: var(--accent);
+      opacity: .35;
+      stroke-width: 7;
+    }
+
+    .hero-art .node {
+      fill: var(--surface);
+      stroke: var(--accent);
+      stroke-width: 2.4;
+    }
+
+    .hero-art .node.solid {
+      fill: var(--accent);
+      stroke: none;
+    }
+
+    .hero-art .plane {
+      display: none;
+    }
+
+    /* Intro: a plane flies the route from the first node to the last while the
+       line draws itself. Reduced-motion users get the finished static route. */
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-art .route {
+        stroke-dasharray: 100;
+        stroke-dashoffset: 100;
+        animation: route-draw 3.6s cubic-bezier(.45, .05, .35, 1) .5s forwards;
+      }
+
+      .hero-art .plane {
+        display: block;
+        fill: var(--accent);
+        stroke: var(--surface);
+        stroke-width: 1.2;
+        stroke-linejoin: round;
+        offset-path: path("M44 236C92 212 104 176 148 170c48-7 58-54 120-84");
+        offset-rotate: auto;
+        offset-distance: 0%;
+        filter: drop-shadow(0 2px 3px rgba(61, 82, 102, .3));
+        animation: plane-fly 3.6s cubic-bezier(.45, .05, .35, 1) .5s forwards;
+      }
+    }
+
+    @keyframes route-draw {
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes plane-fly {
+      to { offset-distance: 100%; }
+    }
+
+    /* Flip cards: only the state-driven part */
+    .flip[data-open="true"] .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    /* Back to top */
+    .to-top {
+      opacity: 0;
+      visibility: hidden;
+      translate: 0 10px;
+      pointer-events: none;
+      transition: opacity .25s ease, translate .25s ease, visibility 0s linear .25s, box-shadow .2s;
+    }
+
+    .to-top.show {
+      opacity: 1;
+      visibility: visible;
+      translate: none;
+      pointer-events: auto;
+      transition: opacity .25s ease, translate .25s ease, visibility 0s, box-shadow .2s;
+    }
+
+    /* Scroll reveal (uses `translate`, so it never fights hover transforms) */
+    .js .reveal {
+      opacity: 0;
+      translate: 0 14px;
+      transition: opacity .7s ease var(--d, 0s), translate .7s ease var(--d, 0s);
+    }
+
+    .js .reveal.in {
+      opacity: 1;
+      translate: none;
+    }
+
+    .js .card.reveal {
+      transition: opacity .7s ease var(--d, 0s), translate .7s ease var(--d, 0s), transform .25s ease, box-shadow .25s ease;
+    }
+
+    @media (min-width: 1021px) {
+      .card:nth-child(4n+2) {
+        --d: .06s;
+      }
+
+      .card:nth-child(4n+3) {
+        --d: .12s;
+      }
+
+      .card:nth-child(4n+4) {
+        --d: .18s;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+      }
+
+      .js .reveal {
+        opacity: 1;
+        translate: none;
+      }
+    }
+
+    @media print {
+
+      header,
+      .bg,
+      .skip,
+      .hero-art,
+      .to-top {
+        display: none;
+      }
+
+      .band {
+        background: none;
+        box-shadow: none;
+        clip-path: none;
+      }
+
+      body::before {
+        display: none;
+      }
+
+      .js .reveal {
+        opacity: 1;
+        translate: none;
+      }
+    }
+  </style>
+
+  <!-- Tailwind components for what repeats a lot -->
+  <style type="text/tailwindcss">
+    @layer base {
+    h1, h2, h3 { @apply text-ink-strong tracking-[-0.02em] leading-[1.15]; }
+  }
+  @layer components {
+    .btn { @apply inline-flex flex-[1_1_100%] items-center justify-center gap-2.5 rounded-full border border-transparent px-[26px] py-3.5 text-[15px] font-semibold no-underline transition duration-200 hover:-translate-y-px hover:shadow-card md:flex-none; }
+    .btn svg { @apply w-[18px] h-[18px] flex-none; }
+    .btn-primary { @apply bg-btn-bg text-btn-ink; }
+    .btn-ghost { @apply bg-surface text-ink-strong border-line; }
+    .card { @apply rounded-3xl border border-line bg-surface px-5 pt-[22px] pb-6 shadow-card transition duration-[250ms] ease-out hover:-translate-y-[3px] hover:shadow-hover md:px-6 md:pt-7 md:pb-[30px]; }
+    .card h3 { @apply text-[1.2rem] font-semibold tracking-[-0.015em]; }
+    .card p { @apply mt-2.5 text-[0.95rem] leading-[1.55] text-ink-soft; }
+    .icon { @apply mb-3.5 grid h-10 w-10 place-items-center rounded-[13px] bg-mint text-accent md:mb-[18px]; }
+    .icon-sky { background: color-mix(in srgb, var(--sky) 45%, var(--surface)); }
+    .icon-soft { @apply border border-line bg-neutral text-ink-soft; }
+    .section-title { @apply font-semibold [font-size:clamp(1.9rem,3.6vw,2.7rem)]; }
+  }
+</style>
+</head>
+
+<body class="m-0 bg-bg font-sans text-base leading-[1.65] text-ink antialiased md:text-[17px]">
+  <a class="skip absolute left-4 -top-20 z-20 rounded-full bg-surface px-[18px] py-2.5 text-sm font-semibold text-ink-strong no-underline shadow-card focus:top-[calc(env(safe-area-inset-top,0px)+8px)]"
+    href="#content"><span lang="en">Skip to content</span><span lang="es">Saltar al contenido</span></a>
+  <div
+    class="bg pointer-events-none absolute inset-x-0 top-0 -z-10 h-[900px] overflow-hidden
+  before:absolute before:-right-[180px] before:top-5 before:h-[620px] before:w-[620px] before:rounded-full before:content-[''] before:bg-[radial-gradient(circle_at_40%_40%,var(--glow-a),transparent_68%)]
+  after:absolute after:-left-[200px] after:top-[420px] after:h-[420px] after:w-[420px] after:rounded-full after:opacity-60 after:content-[''] after:bg-[radial-gradient(circle_at_50%_50%,var(--glow-b),transparent_70%)]"
+    aria-hidden="true"></div>
+
+  <!-- CABECERA: flex + justify-between + items-center, con md: para el responsive -->
+  <header class="sticky top-[env(safe-area-inset-top,0px)] z-[11] border-b border-line bg-header backdrop-blur-[14px]">
+    <div
+      class="mx-auto flex max-w-[1120px] flex-wrap items-center justify-between gap-x-4 gap-y-2.5 px-[18px] pt-2 md:min-h-16 md:flex-nowrap md:gap-4 md:px-6 md:pt-0">
+      <a class="flex items-center gap-2.5 font-semibold tracking-[-0.01em] text-ink-strong no-underline" href="#content"
+        aria-label="Ana González"><span
+          class="grid h-[34px] w-[34px] place-items-center rounded-[11px] bg-mint text-[13px] font-semibold text-ink-strong"
+          aria-hidden="true">AG</span><span>Ana González</span></a>
+      <nav class="contents md:flex md:items-center md:gap-7">
+        <div
+          class="order-3 flex basis-full gap-[22px] overflow-x-auto pb-2.5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:order-none md:basis-auto md:gap-7 md:overflow-visible md:pb-0">
+          <a class="whitespace-nowrap py-0.5 text-[15px] text-ink-soft no-underline transition-colors duration-200 hover:text-ink-strong md:py-0"
+            href="#about"><span lang="en">About</span><span lang="es">Sobre mí</span></a>
+          <a class="whitespace-nowrap py-0.5 text-[15px] text-ink-soft no-underline transition-colors duration-200 hover:text-ink-strong md:py-0"
+            href="#expertise"><span lang="en">Expertise</span><span lang="es">Especialidades</span></a>
+          <a class="whitespace-nowrap py-0.5 text-[15px] text-ink-soft no-underline transition-colors duration-200 hover:text-ink-strong md:py-0"
+            href="#projects"><span lang="en">Projects</span><span lang="es">Proyectos</span></a>
+          <a class="whitespace-nowrap py-0.5 text-[15px] text-ink-soft no-underline transition-colors duration-200 hover:text-ink-strong md:py-0"
+            href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+        </div>
+        <div class="lang ml-auto inline-flex rounded-full border border-line bg-neutral p-[3px] md:ml-0" role="group"
+          aria-label="Language / Idioma">
+          <button
+            class="cursor-pointer rounded-full border-0 bg-transparent px-3.5 py-2 text-[13px] font-semibold text-ink transition duration-200 aria-[pressed=false]:hover:bg-surface aria-[pressed=true]:bg-accent aria-[pressed=true]:text-chip-ink aria-[pressed=true]:shadow-chip"
+            type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+          <button
+            class="cursor-pointer rounded-full border-0 bg-transparent px-3.5 py-2 text-[13px] font-semibold text-ink transition duration-200 aria-[pressed=false]:hover:bg-surface aria-[pressed=true]:bg-accent aria-[pressed=true]:text-chip-ink aria-[pressed=true]:shadow-chip"
+            type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="mx-auto max-w-[1120px] px-[18px] md:px-6">
+
+    <!-- 1. HERO -->
+    <section
+      class="grid grid-cols-1 items-center justify-items-start gap-9 pt-10 pb-[72px] md:gap-12 md:pt-16 md:pb-[120px] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:justify-items-stretch lg:gap-14 lg:pt-24">
+      <div class="max-w-[760px]">
+        <h1 class="font-semibold tracking-[-0.035em] [font-size:clamp(2.6rem,6.4vw,4.6rem)]">Ana González</h1>
+        <p class="mt-5 max-w-[30ch] font-medium leading-[1.4] text-ink-strong [font-size:clamp(1.1rem,2vw,1.3rem)]">
+          <span lang="en">Industrial Engineer | Global Transport Capabilities Manager at Pfizer</span><span
+            lang="es">Ingeniera Industrial | Global Transport Capabilities Manager en Pfizer</span></p>
+        <p class="mt-3.5 text-[15.5px] font-medium text-accent"><span lang="en">Pharma Supply Chain · Cold Chain ·
+            Digital Transformation · AI</span><span lang="es">Supply Chain Farmacéutica · Cadena de Frío ·
+            Transformación Digital · IA</span></p>
+        <p
+          class="mt-8 max-w-[32ch] border-l-[3px] border-aqua pl-5 font-medium italic leading-[1.25] tracking-[-0.02em] text-accent [font-size:clamp(1.5rem,3.2vw,2.1rem)]">
+          <span lang="en">Building the digital capabilities that make global transport possible.</span><span
+            lang="es">Creando las capacidades digitales que hacen posible el transporte global.</span></p>
+        <div class="mt-10 flex flex-wrap gap-3">
+          <a class="btn btn-primary" href="#about"><span lang="en">About Me</span><span lang="es">Sobre mí</span></a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/anagonzalezmateos/" target="_blank"
+            rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.6V9h3.5v11.4z" />
+            </svg>
+            <span>LinkedIn</span>
+            <span class="sr-only"><span lang="en">(opens in a new tab)</span><span lang="es">(se abre en una pestaña
+                nueva)</span></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Decorative only: global transport routes. -->
+      <div class="hero-art w-full max-w-[210px] justify-self-center md:max-w-[300px] lg:max-w-[420px]"
+        aria-hidden="true">
+        <svg class="block h-auto w-full overflow-visible" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+          <circle class="halo" cx="160" cy="160" r="148" />
+          <circle class="ring" cx="160" cy="160" r="104" />
+          <circle class="ring faint" cx="160" cy="160" r="64" />
+          <ellipse class="ring faint" cx="160" cy="160" rx="42" ry="104" />
+          <path class="grid-line" d="M56 160h208" />
+          <path class="grid-line" d="M78 112h164" />
+          <path class="grid-line" d="M78 208h164" />
+          <circle class="dot" cx="104" cy="118" r="3" />
+          <circle class="dot" cx="226" cy="196" r="3" />
+          <circle class="dot" cx="186" cy="238" r="3" />
+          <path class="route trail" pathLength="100" d="M44 236C92 212 104 176 148 170c48-7 58-54 120-84" />
+          <path class="route" pathLength="100" d="M44 236C92 212 104 176 148 170c48-7 58-54 120-84" />
+          <circle class="node" cx="44" cy="236" r="7" />
+          <circle class="node solid" cx="148" cy="170" r="7" />
+          <circle class="node" cx="268" cy="86" r="7" />
+          <g class="plane" aria-hidden="true"><path d="M12 0L3-2-1-11-5-11-3-2.5-10-1.5-12-5-14-5-13 0-14 5-12 5-10 1.5-3 2.5-5 11-1 11 3 2Z" /></g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section
+      class="grid grid-cols-1 items-start gap-7 border-t border-line py-[72px] md:py-28 lg:grid-cols-[0.9fr_1.1fr] lg:gap-[72px]"
+      id="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="reveal section-title max-w-[20ch] lg:max-w-[14ch]"><span lang="en">Engineering
+          mindset. Supply chain expertise. Digital focus.</span><span lang="es">Mentalidad de ingeniera. Experiencia en
+          supply chain. Enfoque digital.</span></h2>
+      <div
+        class="reveal grid max-w-[58ch] gap-[22px] text-[1.08rem] text-ink-soft [&>p:first-child]:text-[1.18rem] [&>p:first-child]:text-ink-strong">
+        <p><span lang="en">Industrial Engineer with experience across the pharmaceutical, logistics and e-commerce
+            industries, combining supply chain expertise, cold chain transportation and digital capabilities to improve
+            how operations work and decisions are made.</span><span lang="es">Ingeniera Industrial con experiencia en
+            los sectores farmacéutico, logístico y de e-commerce, que combina conocimiento de supply chain, transporte
+            en cadena de frío y capacidades digitales para mejorar cómo funcionan las operaciones y cómo se toman las
+            decisiones.</span></p>
+        <p><span lang="en">Currently in Global Transport Capabilities at Pfizer, after Amazon. Focused on turning
+            complex operational challenges into simple, data-driven and scalable solutions that connect business,
+            technology and people.</span><span lang="es">Actualmente en Global Transport Capabilities en Pfizer, con
+            experiencia previa en Amazon. Enfoque en convertir retos operativos complejos en soluciones simples, basadas
+            en datos y escalables, que conectan negocio, tecnología y personas.</span></p>
+      </div>
+    </section>
+
+    <!-- 3. EXPERTISE -->
+    <section class="band pt-16 pb-[72px] md:pt-24 md:pb-28" id="expertise" aria-labelledby="exp-title">
+      <div class="reveal mb-9 md:mb-14">
+        <h2 id="exp-title" class="section-title"><span lang="en">Expertise</span><span lang="es">Especialidades</span>
+        </h2>
+      </div>
+      <ul class="m-0 grid list-none grid-cols-1 gap-5 p-0 md:grid-cols-2 lg:grid-cols-4">
+        <li class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9" />
+            </svg></div>
+          <h3><span lang="en">Pharma &amp; Cold Chain</span><span lang="es">Farma y Cadena de Frío</span></h3>
+          <p><span lang="en">Pharmaceutical transportation, temperature-controlled logistics and supply chain
+              operations.</span><span lang="es">Transporte farmacéutico, logística con temperatura controlada y
+              operaciones de supply chain.</span></p>
+        </li>
+        <li class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" />
+              <circle cx="7" cy="17.5" r="1.8" />
+              <circle cx="17" cy="17.5" r="1.8" />
+            </svg></div>
+          <h3><span lang="en">Transport Strategy</span><span lang="es">Estrategia de Transporte</span></h3>
+          <p><span lang="en">Market intelligence, sourcing strategies, carrier management and transportation
+              optimization.</span><span lang="es">Inteligencia de mercado, estrategias de sourcing, gestión de
+              transportistas y optimización del transporte.</span></p>
+        </li>
+        <li class="card reveal">
+          <div class="icon icon-sky"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="6" y="6" width="12" height="12" rx="2" />
+              <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+            </svg></div>
+          <h3><span lang="en">Digital &amp; AI</span><span lang="es">Digital e IA</span></h3>
+          <p><span lang="en">Artificial Intelligence, Microsoft Copilot, automation and Human-in-the-Loop
+              solutions.</span><span lang="es">Inteligencia artificial, Microsoft Copilot, automatización y soluciones
+              Human-in-the-Loop.</span></p>
+        </li>
+        <li class="card reveal">
+          <div class="icon icon-sky"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 20v-6M12 20V5M19 20v-9" />
+            </svg></div>
+          <h3><span lang="en">Data &amp; Analytics</span><span lang="es">Datos y Analítica</span></h3>
+          <p><span lang="en">Power BI, Python, KPI analysis and data-driven decision making.</span><span lang="es">Power
+              BI, Python, análisis de KPIs y toma de decisiones basada en datos.</span></p>
+        </li>
+        <li class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4" />
+            </svg></div>
+          <h3><span lang="en">Process Improvement</span><span lang="es">Mejora de Procesos</span></h3>
+          <p><span lang="en">Continuous Improvement, Lean Six Sigma and process optimization.</span><span
+              lang="es">Mejora continua, Lean Six Sigma y optimización de procesos.</span></p>
+        </li>
+        <li class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M9 4v16M15 4v10" />
+            </svg></div>
+          <h3><span lang="en">Project Management</span><span lang="es">Gestión de Proyectos</span></h3>
+          <p><span lang="en">Cross-functional initiatives, implementation and business transformation.</span><span
+              lang="es">Iniciativas multifuncionales, implantación y transformación del negocio.</span></p>
+        </li>
+        <li class="card reveal">
+          <div class="icon icon-soft"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="8" r="3" />
+              <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.5a3 3 0 0 1 0 5.5M18 14.5c2 .7 3 2.5 3 5.5" />
+            </svg></div>
+          <h3><span lang="en">Leadership</span><span lang="es">Liderazgo</span></h3>
+          <p><span lang="en">Team leadership, stakeholder management and change management.</span><span
+              lang="es">Liderazgo de equipos, gestión de stakeholders y gestión del cambio.</span></p>
+        </li>
+        <li class="card reveal">
+          <div class="icon icon-soft"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
+            </svg></div>
+          <h3><span lang="en">Languages</span><span lang="es">Idiomas</span></h3>
+          <ul class="m-0 mt-3 grid list-none gap-1.5 p-0 text-[0.95rem] text-ink-soft">
+            <li><b class="font-semibold text-ink-strong"><span lang="en">Spanish</span><span
+                  lang="es">Español</span></b> · <span lang="en">Native</span><span lang="es">Nativo</span></li>
+            <li><b class="font-semibold text-ink-strong"><span lang="en">English</span><span lang="es">Inglés</span></b>
+              · C1</li>
+            <li><b class="font-semibold text-ink-strong"><span lang="en">Italian</span><span
+                  lang="es">Italiano</span></b> · C1</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 3b. PROJECTS: grid + grid-cols-1 + md:grid-cols-3 + gap-6 -->
+    <section class="pt-16 pb-[72px] md:pt-24 md:pb-28" id="projects" aria-labelledby="proj-title">
+      <div class="reveal mb-9 md:mb-14">
+        <h2 id="proj-title" class="section-title"><span lang="en">Projects</span><span lang="es">Proyectos</span></h2>
+      </div>
+      <ul class="m-0 grid list-none grid-cols-1 gap-6 p-0 md:grid-cols-3">
+        <li class="reveal grid">
+          <div
+            class="flip block w-full cursor-pointer rounded-[28px] transition duration-[250ms] ease-out [-webkit-tap-highlight-color:transparent] [perspective:1400px] hover:-translate-y-[3px]"
+            data-flip>
+            <div
+              class="flip-inner relative block h-full min-h-[320px] w-full transition-transform duration-700 ease-[cubic-bezier(.4,.2,.2,1)] [transform-style:preserve-3d] md:min-h-[340px]">
+              <div
+                class="face front relative flex min-h-full flex-col justify-between rounded-[28px] border border-line bg-surface p-[26px] shadow-card [backface-visibility:hidden] md:p-8">
+                <div class="flex items-center justify-between gap-3">
+                  <span
+                    class="proj-icon grid h-[46px] w-[46px] place-items-center rounded-[15px] bg-mint text-accent"><svg
+                      viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="3" y="7" width="18" height="10" rx="1.5" />
+                      <path d="M8 7v10M12 7v10M16 7v10" />
+                    </svg></span>
+                  <button
+                    class="hint -mx-2.5 -my-1.5 inline-flex cursor-pointer items-center gap-1.5 rounded-full border-0 bg-transparent px-2.5 py-1.5 text-[13px] font-medium text-ink-soft transition duration-200 hover:bg-neutral hover:text-ink-strong focus-visible:outline-offset-1 [&[hidden]]:hidden"
+                    type="button" hidden aria-expanded="false" aria-controls="proj-ocean">
+                    <span lang="en">See details</span><span lang="es">Ver detalle</span>
+                    <span class="sr-only">: <span lang="en">Ocean Container Fill Rate Improvement</span><span
+                        lang="es">Mejora del Fill Rate de Contenedores Marítimos</span></span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4" />
+                    </svg>
+                  </button>
+                </div>
+                <div>
+                  <span
+                    class="block font-semibold leading-none tracking-[-0.04em] text-accent [font-size:clamp(2.8rem,6vw,3.8rem)]">$2M</span>
+                  <span class="mt-2 block text-[.95rem] text-ink-soft"><span lang="en">annual savings</span><span
+                      lang="es">de ahorro anual</span></span>
+                  <h3
+                    class="mt-[22px] block text-[1.2rem] font-semibold leading-[1.3] tracking-[-0.01em] text-ink-strong">
+                    <span lang="en">Ocean Container Fill Rate Improvement</span><span lang="es">Mejora del Fill Rate de
+                      Contenedores Marítimos</span></h3>
+                </div>
+              </div>
+              <div
+                class="face back absolute inset-0 flex min-h-full flex-col justify-between rounded-[28px] border border-line bg-[color-mix(in_srgb,var(--mint)_45%,var(--surface))] p-[26px] shadow-card [backface-visibility:hidden] [transform:rotateY(180deg)] md:p-8"
+                id="proj-ocean" aria-hidden="true">
+                <div>
+                  <h3 class="block text-[1.2rem] font-semibold leading-[1.3] tracking-[-0.01em] text-ink-strong"><span
+                      lang="en">Ocean Container Fill Rate Improvement</span><span lang="es">Mejora del Fill Rate de
+                      Contenedores Marítimos</span></h3>
+                  <p class="mt-4 block text-[1.05rem] leading-[1.6] text-ink"><span lang="en">Increasing how fully ocean
+                      containers are loaded, so the same volume ships in fewer containers.</span><span lang="es">Aumento
+                      del nivel de llenado de los contenedores marítimos, para transportar el mismo volumen con menos
+                      contenedores.</span></p>
+                </div>
+                <div class="flex items-end justify-between gap-3">
+                  <span class="font-semibold text-accent"><span lang="en">$2M annual savings</span><span lang="es">$2M
+                      de ahorro anual</span></span>
+                  <button
+                    class="hint -mx-2.5 -my-1.5 inline-flex cursor-pointer items-center gap-1.5 rounded-full border-0 bg-transparent px-2.5 py-1.5 text-[13px] font-medium text-ink-soft transition duration-200 hover:bg-neutral hover:text-ink-strong focus-visible:outline-offset-1 [&[hidden]]:hidden"
+                    type="button" hidden aria-expanded="false" aria-controls="proj-ocean">
+                    <span lang="en">Back</span><span lang="es">Volver</span>
+                    <span class="sr-only">: <span lang="en">Ocean Container Fill Rate Improvement</span><span
+                        lang="es">Mejora del Fill Rate de Contenedores Marítimos</span></span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="reveal grid">
+          <div
+            class="flip block w-full cursor-pointer rounded-[28px] transition duration-[250ms] ease-out [-webkit-tap-highlight-color:transparent] [perspective:1400px] hover:-translate-y-[3px]"
+            data-flip>
+            <div
+              class="flip-inner relative block h-full min-h-[320px] w-full transition-transform duration-700 ease-[cubic-bezier(.4,.2,.2,1)] [transform-style:preserve-3d] md:min-h-[340px]">
+              <div
+                class="face front relative flex min-h-full flex-col justify-between rounded-[28px] border border-line bg-surface p-[26px] shadow-card [backface-visibility:hidden] md:p-8">
+                <div class="flex items-center justify-between gap-3">
+                  <span
+                    class="proj-icon grid h-[46px] w-[46px] place-items-center rounded-[15px] bg-mint text-accent"><svg
+                      viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="5" y="8" width="14" height="10" rx="3" />
+                      <path d="M12 4v4M9.5 13h.01M14.5 13h.01" />
+                    </svg></span>
+                  <button
+                    class="hint -mx-2.5 -my-1.5 inline-flex cursor-pointer items-center gap-1.5 rounded-full border-0 bg-transparent px-2.5 py-1.5 text-[13px] font-medium text-ink-soft transition duration-200 hover:bg-neutral hover:text-ink-strong focus-visible:outline-offset-1 [&[hidden]]:hidden"
+                    type="button" hidden aria-expanded="false" aria-controls="proj-poa">
+                    <span lang="en">See details</span><span lang="es">Ver detalle</span>
+                    <span class="sr-only">: <span lang="en">Agent POA Development</span><span lang="es">Desarrollo de
+                        Agent POA</span></span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4" />
+                    </svg>
+                  </button>
+                </div>
+                <div>
+                  <span
+                    class="block font-semibold leading-none tracking-[-0.04em] text-accent [font-size:clamp(2.8rem,6vw,3.8rem)]">100h</span>
+                  <span class="mt-2 block text-[.95rem] text-ink-soft"><span lang="en">saved per year</span><span
+                      lang="es">ahorradas al año</span></span>
+                  <h3
+                    class="mt-[22px] block text-[1.2rem] font-semibold leading-[1.3] tracking-[-0.01em] text-ink-strong">
+                    <span lang="en">Agent POA Development</span><span lang="es">Desarrollo de Agent POA</span></h3>
+                </div>
+              </div>
+              <div
+                class="face back absolute inset-0 flex min-h-full flex-col justify-between rounded-[28px] border border-line bg-[color-mix(in_srgb,var(--mint)_45%,var(--surface))] p-[26px] shadow-card [backface-visibility:hidden] [transform:rotateY(180deg)] md:p-8"
+                id="proj-poa" aria-hidden="true">
+                <div>
+                  <h3 class="block text-[1.2rem] font-semibold leading-[1.3] tracking-[-0.01em] text-ink-strong"><span
+                      lang="en">Agent POA Development</span><span lang="es">Desarrollo de Agent POA</span></h3>
+                  <p class="mt-4 block text-[1.05rem] leading-[1.6] text-ink"><span lang="en">Development of an
+                      automation agent that takes over a recurring operational task.</span><span lang="es">Desarrollo de
+                      un agente de automatización que asume una tarea operativa recurrente.</span></p>
+                </div>
+                <div class="flex items-end justify-between gap-3">
+                  <span class="font-semibold text-accent"><span lang="en">100 hours saved per year</span><span
+                      lang="es">100 horas ahorradas al año</span></span>
+                  <button
+                    class="hint -mx-2.5 -my-1.5 inline-flex cursor-pointer items-center gap-1.5 rounded-full border-0 bg-transparent px-2.5 py-1.5 text-[13px] font-medium text-ink-soft transition duration-200 hover:bg-neutral hover:text-ink-strong focus-visible:outline-offset-1 [&[hidden]]:hidden"
+                    type="button" hidden aria-expanded="false" aria-controls="proj-poa">
+                    <span lang="en">Back</span><span lang="es">Volver</span>
+                    <span class="sr-only">: <span lang="en">Agent POA Development</span><span lang="es">Desarrollo de
+                        Agent POA</span></span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. CONTACT -->
+    <section class="band py-[72px] text-center md:py-24" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="sr-only"><span lang="en">Contact</span><span lang="es">Contacto</span></h2>
+      <div class="reveal flex flex-wrap justify-center gap-3">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/anagonzalezmateos/" target="_blank"
+          rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.6V9h3.5v11.4z" />
+          </svg>
+          <span>LinkedIn</span>
+          <span class="sr-only"><span lang="en">(opens in a new tab)</span><span lang="es">(se abre en una pestaña
+              nueva)</span></span>
+        </a>
+        <a class="btn btn-ghost" href="mailto:">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3 7 9 6 9-6" />
+          </svg>
+          <span><span lang="en">Email</span><span lang="es">Enviar email</span></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mx-auto max-w-[1120px] px-[18px] pt-2 pb-12 text-center text-[13.5px] text-ink-soft md:px-6">© 2026 Ana
+    González</footer>
+
+  <button
+    class="to-top fixed bottom-[calc(14px+env(safe-area-inset-bottom,0px))] right-3.5 z-[12] grid h-11 w-11 cursor-pointer place-items-center rounded-full border border-transparent bg-btn-bg p-0 text-btn-ink shadow-card hover:shadow-hover md:bottom-[calc(20px+env(safe-area-inset-bottom,0px))] md:right-5 md:h-12 md:w-12 [&[hidden]]:hidden"
+    type="button" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+    <span class="sr-only"><span lang="en">Back to top</span><span lang="es">Volver arriba</span></span>
+  </button>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+
+      var titles = {
+        en: "Ana González · Industrial Engineer",
+        es: "Ana González · Ingeniera Industrial"
+      };
+      var descriptions = {
+        en: "Industrial Engineer and Global Transport Capabilities Manager at Pfizer. Pharma supply chain, cold chain, digital transformation and AI.",
+        es: "Ingeniera Industrial y Global Transport Capabilities Manager en Pfizer. Supply chain farmacéutica, cadena de frío, transformación digital e IA."
+      };
+      var buttons = document.querySelectorAll(".lang button");
+
+      function setLang(lang) {
+        if (!titles[lang]) lang = "en";
+        root.lang = lang;
+        document.title = titles[lang];
+        var md = document.querySelector('meta[name="description"]');
+        if (md) md.setAttribute("content", descriptions[lang]);
+        buttons.forEach(function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+        });
+        try { localStorage.setItem("ana-lang", lang); } catch (e) { }
+      }
+
+      var initial = "en";
+      try {
+        var saved = localStorage.getItem("ana-lang");
+        if (saved === "en" || saved === "es") initial = saved;
+        else if ((navigator.language || "").toLowerCase().indexOf("es") === 0) initial = "es";
+      } catch (e) { }
+      setLang(initial);
+
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+      });
+
+      // Project cards. The buttons are the real control; clicking anywhere on the
+      // card is a shortcut that goes through them.
+      document.querySelectorAll("[data-flip]").forEach(function (card) {
+        var toggles = card.querySelectorAll(".hint");
+        var front = card.querySelector(".face.front");
+        var back = card.querySelector(".face.back");
+        toggles.forEach(function (t) { t.hidden = false; });
+
+        function setOpen(open, moveFocus) {
+          card.setAttribute("data-open", open ? "true" : "false");
+          toggles.forEach(function (t) {
+            t.setAttribute("aria-expanded", open ? "true" : "false");
+          });
+
+          var arriving = open ? back : front;
+          var leaving = open ? front : back;
+          // The arriving face joins the tree first, so focus has somewhere to land
+          // before the leaving one is removed from it.
+          arriving.removeAttribute("aria-hidden");
+          toggles[open ? 1 : 0].removeAttribute("tabindex");
+          if (moveFocus) toggles[open ? 1 : 0].focus();
+          leaving.setAttribute("aria-hidden", "true");
+          toggles[open ? 0 : 1].setAttribute("tabindex", "-1");
+        }
+
+        setOpen(false, false);
+
+        toggles.forEach(function (t) {
+          t.addEventListener("click", function () {
+            setOpen(card.getAttribute("data-open") !== "true", true);
+          });
+        });
+
+        card.addEventListener("click", function (e) {
+          if (e.target.closest(".hint")) return; // the button handles its own click
+          // Only chase the focus if it was already inside the card, so a mouse
+          // click does not steal it from somewhere else.
+          setOpen(card.getAttribute("data-open") !== "true", card.contains(document.activeElement));
+        });
+
+        card.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && card.getAttribute("data-open") === "true") setOpen(false, true);
+        });
+      });
+
+      // Back to top: only useful with JS, so the button starts hidden in the markup.
+      var toTop = document.querySelector(".to-top");
+      var brand = document.querySelector(".brand");
+      if (toTop) {
+        toTop.hidden = false;
+        toTop.addEventListener("click", function () {
+          // Focus moves first so keyboard users are not stranded on a button that
+          // is about to hide itself; preventScroll keeps the smooth scroll intact.
+          if (brand) { try { brand.focus({ preventScroll: true }); } catch (e) { brand.focus(); } }
+          // No explicit behavior: this follows the CSS scroll-behavior, which the
+          // reduced-motion media query already switches to auto.
+          window.scrollTo({ top: 0 });
+        });
+
+        var showAfter = function () {
+          toTop.classList.toggle("show", window.scrollY > window.innerHeight * 0.6);
+        };
+        var ticking = false;
+        window.addEventListener("scroll", function () {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(function () { showAfter(); ticking = false; });
+        }, { passive: true });
+        showAfter();
+      }
+
+      // Gentle scroll reveal
+      var items = document.querySelectorAll(".reveal");
+      function revealAll() {
+        items.forEach(function (el) { el.classList.add("in"); });
+      }
+      if ("IntersectionObserver" in window) {
+        var works = false;
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { works = true; en.target.classList.add("in"); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+        items.forEach(function (el) { io.observe(el); });
+
+        // Safety net. The text starts at opacity 0, so an observer that never
+        // reports an intersection would leave the page blank; some embedded and
+        // headless renderers do exactly that. The test is geometric on purpose: if
+        // something sitting inside the viewport is still hidden, the observer is
+        // not doing its job. Losing the fade-in beats losing the content.
+        var pending = false;
+        function checkStuck() {
+          if (works) { window.removeEventListener("scroll", onScroll); return; }
+          var stuck = [].some.call(items, function (el) {
+            if (el.classList.contains("in")) return false;
+            var r = el.getBoundingClientRect();
+            return r.top < window.innerHeight && r.bottom > 0;
+          });
+          if (stuck) revealAll();
+        }
+        function onScroll() {
+          // The observer is asynchronous, so give it a moment to win before
+          // declaring it broken.
+          if (pending) return;
+          pending = true;
+          setTimeout(function () { pending = false; checkStuck(); }, 400);
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        setTimeout(checkStuck, 2000);
+      } else {
+        revealAll();
+      }
+    })();
+  </script>
+</body>
+
+</html>
