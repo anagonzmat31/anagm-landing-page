@@ -204,6 +204,26 @@ p { margin: 0; }
   clip-path: inset(0 -100vmax);
 }
 
+/* Experience & Education timeline */
+.experience { padding-top: 96px; border-top: 1px solid var(--line); }
+.timeline {
+  list-style: none; margin: 0 0 0 8px; padding: 0 0 0 28px; max-width: 640px;
+  display: grid; gap: 40px; border-left: 2px solid var(--line);
+}
+.timeline li { position: relative; }
+.timeline li::before {
+  content: ""; position: absolute; left: -36px; top: 6px; box-sizing: border-box;
+  width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--accent); background: var(--surface);
+}
+.timeline li.now::before { background: var(--accent); }
+.timeline time { font-size: 14px; font-weight: 600; letter-spacing: .025em; color: var(--accent); }
+.timeline h3 { margin-top: 4px; font-size: 1.2rem; font-weight: 600; letter-spacing: -0.015em; }
+.timeline p { margin-top: 4px; font-size: .95rem; color: var(--ink-soft); }
+@media (min-width: 721px) {
+  .timeline { margin-left: 12px; padding-left: 36px; }
+  .timeline li::before { left: -44px; }
+}
+
 /* Expertise */
 .expertise { padding-top: 96px; }
 .head { margin-bottom: 56px; }
@@ -348,12 +368,16 @@ footer { max-width: 1120px; margin: 0 auto; padding: 8px 24px 48px; text-align: 
   nav { display: contents; }
   .lang { margin-left: auto; }
   nav .links {
-    order: 3; flex-basis: 100%; gap: 22px; padding-bottom: 10px;
+    order: 3; flex-basis: 100%; gap: 22px; padding-bottom: 0;
     overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none;
     -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
   }
   nav .links::-webkit-scrollbar { display: none; }
-  nav .links a { white-space: nowrap; padding: 2px 0; }
+  /* Touch targets: at least 44px tall, without changing how the page looks. */
+  nav .links a { white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; }
+  .brand { min-height: 44px; }
+  .lang button { min-height: 44px; min-width: 44px; }
+  .hint { padding: 12px 14px; margin: -12px -14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
